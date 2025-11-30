@@ -1,0 +1,324 @@
+{
+  "config": {
+    "configFile": "C:\\Users\\subha\\OneDrive\\Documents\\PlaywrightAutomation\\playwright.config.js",
+    "rootDir": "C:/Users/subha/OneDrive/Documents/PlaywrightAutomation/tests",
+    "forbidOnly": false,
+    "fullyParallel": true,
+    "globalSetup": null,
+    "globalTeardown": null,
+    "globalTimeout": 0,
+    "grep": {},
+    "grepInvert": null,
+    "maxFailures": 0,
+    "metadata": {
+      "actualWorkers": 1
+    },
+    "preserveOutput": "always",
+    "reporter": [
+      [
+        "html",
+        {
+          "open": "never"
+        }
+      ],
+      [
+        "json",
+        {
+          "outputFile": "test-results.json"
+        }
+      ],
+      [
+        "junit",
+        {
+          "outputFile": "results.xml"
+        }
+      ],
+      [
+        "C:\\Users\\subha\\OneDrive\\Documents\\PlaywrightAutomation\\node_modules\\allure-playwright\\dist\\cjs\\index.js",
+        {
+          "outputFolder": "myallure-results"
+        }
+      ]
+    ],
+    "reportSlowTests": {
+      "max": 5,
+      "threshold": 300000
+    },
+    "quiet": false,
+    "projects": [
+      {
+        "outputDir": "C:/Users/subha/OneDrive/Documents/PlaywrightAutomation/test-results",
+        "repeatEach": 1,
+        "retries": 2,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "chromium",
+        "name": "chromium",
+        "testDir": "C:/Users/subha/OneDrive/Documents/PlaywrightAutomation/tests",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 30000
+      },
+      {
+        "outputDir": "C:/Users/subha/OneDrive/Documents/PlaywrightAutomation/test-results",
+        "repeatEach": 1,
+        "retries": 2,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "firefox",
+        "name": "firefox",
+        "testDir": "C:/Users/subha/OneDrive/Documents/PlaywrightAutomation/tests",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 30000
+      },
+      {
+        "outputDir": "C:/Users/subha/OneDrive/Documents/PlaywrightAutomation/test-results",
+        "repeatEach": 1,
+        "retries": 2,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "webkit",
+        "name": "webkit",
+        "testDir": "C:/Users/subha/OneDrive/Documents/PlaywrightAutomation/tests",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 30000
+      }
+    ],
+    "shard": null,
+    "updateSnapshots": "missing",
+    "updateSourceMethod": "patch",
+    "version": "1.56.1",
+    "workers": 6,
+    "webServer": null
+  },
+  "suites": [
+    {
+      "title": "Retrytest.spec.js",
+      "file": "Retrytest.spec.js",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "test",
+          "ok": false,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "failed",
+                  "duration": 17343,
+                  "error": {
+                    "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBeFalsy\u001b[2m()\u001b[22m\n\nReceived: \u001b[31mtrue\u001b[39m",
+                    "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBeFalsy\u001b[2m()\u001b[22m\n\nReceived: \u001b[31mtrue\u001b[39m\n    at C:\\Users\\subha\\OneDrive\\Documents\\PlaywrightAutomation\\tests\\Retrytest.spec.js:29:22",
+                    "location": {
+                      "file": "C:\\Users\\subha\\OneDrive\\Documents\\PlaywrightAutomation\\tests\\Retrytest.spec.js",
+                      "column": 22,
+                      "line": 29
+                    },
+                    "snippet": "\u001b[0m \u001b[90m 27 |\u001b[39m \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mwaitForTimeout(\u001b[35m3000\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 28 |\u001b[39m \u001b[36mconst\u001b[39m status\u001b[33m=\u001b[39m \u001b[36mawait\u001b[39m cart\u001b[33m.\u001b[39mcheckProductsInCart(\u001b[32m\"Samsung galaxy s6\"\u001b[39m)\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 29 |\u001b[39m expect(\u001b[36mawait\u001b[39m status)\u001b[33m.\u001b[39mtoBeFalsy()    \u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                      \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 30 |\u001b[39m\n \u001b[90m 31 |\u001b[39m\n \u001b[90m 32 |\u001b[39m\u001b[0m"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "C:\\Users\\subha\\OneDrive\\Documents\\PlaywrightAutomation\\tests\\Retrytest.spec.js",
+                        "column": 22,
+                        "line": 29
+                      },
+                      "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBeFalsy\u001b[2m()\u001b[22m\n\nReceived: \u001b[31mtrue\u001b[39m\n\n\u001b[0m \u001b[90m 27 |\u001b[39m \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mwaitForTimeout(\u001b[35m3000\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 28 |\u001b[39m \u001b[36mconst\u001b[39m status\u001b[33m=\u001b[39m \u001b[36mawait\u001b[39m cart\u001b[33m.\u001b[39mcheckProductsInCart(\u001b[32m\"Samsung galaxy s6\"\u001b[39m)\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 29 |\u001b[39m expect(\u001b[36mawait\u001b[39m status)\u001b[33m.\u001b[39mtoBeFalsy()    \u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                      \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 30 |\u001b[39m\n \u001b[90m 31 |\u001b[39m\n \u001b[90m 32 |\u001b[39m\u001b[0m\n\u001b[2m    at C:\\Users\\subha\\OneDrive\\Documents\\PlaywrightAutomation\\tests\\Retrytest.spec.js:29:22\u001b[22m"
+                    }
+                  ],
+                  "stdout": [
+                    {
+                      "text": "Samsung galaxy s6\n"
+                    }
+                  ],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2025-10-29T05:38:55.663Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "screenshot",
+                      "contentType": "image/png",
+                      "path": "C:\\Users\\subha\\OneDrive\\Documents\\PlaywrightAutomation\\test-results\\Retrytest-test-chromium\\test-failed-1.png"
+                    },
+                    {
+                      "name": "video",
+                      "contentType": "video/webm",
+                      "path": "C:\\Users\\subha\\OneDrive\\Documents\\PlaywrightAutomation\\test-results\\Retrytest-test-chromium\\video.webm"
+                    },
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "C:\\Users\\subha\\OneDrive\\Documents\\PlaywrightAutomation\\test-results\\Retrytest-test-chromium\\error-context.md"
+                    },
+                    {
+                      "name": "trace",
+                      "contentType": "application/zip",
+                      "path": "C:\\Users\\subha\\OneDrive\\Documents\\PlaywrightAutomation\\test-results\\Retrytest-test-chromium\\trace.zip"
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "C:\\Users\\subha\\OneDrive\\Documents\\PlaywrightAutomation\\tests\\Retrytest.spec.js",
+                    "column": 22,
+                    "line": 29
+                  }
+                },
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 0,
+                  "status": "failed",
+                  "duration": 16769,
+                  "error": {
+                    "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBeFalsy\u001b[2m()\u001b[22m\n\nReceived: \u001b[31mtrue\u001b[39m",
+                    "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBeFalsy\u001b[2m()\u001b[22m\n\nReceived: \u001b[31mtrue\u001b[39m\n    at C:\\Users\\subha\\OneDrive\\Documents\\PlaywrightAutomation\\tests\\Retrytest.spec.js:29:22",
+                    "location": {
+                      "file": "C:\\Users\\subha\\OneDrive\\Documents\\PlaywrightAutomation\\tests\\Retrytest.spec.js",
+                      "column": 22,
+                      "line": 29
+                    },
+                    "snippet": "\u001b[0m \u001b[90m 27 |\u001b[39m \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mwaitForTimeout(\u001b[35m3000\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 28 |\u001b[39m \u001b[36mconst\u001b[39m status\u001b[33m=\u001b[39m \u001b[36mawait\u001b[39m cart\u001b[33m.\u001b[39mcheckProductsInCart(\u001b[32m\"Samsung galaxy s6\"\u001b[39m)\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 29 |\u001b[39m expect(\u001b[36mawait\u001b[39m status)\u001b[33m.\u001b[39mtoBeFalsy()    \u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                      \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 30 |\u001b[39m\n \u001b[90m 31 |\u001b[39m\n \u001b[90m 32 |\u001b[39m\u001b[0m"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "C:\\Users\\subha\\OneDrive\\Documents\\PlaywrightAutomation\\tests\\Retrytest.spec.js",
+                        "column": 22,
+                        "line": 29
+                      },
+                      "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBeFalsy\u001b[2m()\u001b[22m\n\nReceived: \u001b[31mtrue\u001b[39m\n\n\u001b[0m \u001b[90m 27 |\u001b[39m \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mwaitForTimeout(\u001b[35m3000\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 28 |\u001b[39m \u001b[36mconst\u001b[39m status\u001b[33m=\u001b[39m \u001b[36mawait\u001b[39m cart\u001b[33m.\u001b[39mcheckProductsInCart(\u001b[32m\"Samsung galaxy s6\"\u001b[39m)\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 29 |\u001b[39m expect(\u001b[36mawait\u001b[39m status)\u001b[33m.\u001b[39mtoBeFalsy()    \u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                      \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 30 |\u001b[39m\n \u001b[90m 31 |\u001b[39m\n \u001b[90m 32 |\u001b[39m\u001b[0m\n\u001b[2m    at C:\\Users\\subha\\OneDrive\\Documents\\PlaywrightAutomation\\tests\\Retrytest.spec.js:29:22\u001b[22m"
+                    }
+                  ],
+                  "stdout": [
+                    {
+                      "text": "Samsung galaxy s6\n"
+                    }
+                  ],
+                  "stderr": [],
+                  "retry": 1,
+                  "startTime": "2025-10-29T05:39:14.792Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "screenshot",
+                      "contentType": "image/png",
+                      "path": "C:\\Users\\subha\\OneDrive\\Documents\\PlaywrightAutomation\\test-results\\Retrytest-test-chromium-retry1\\test-failed-1.png"
+                    },
+                    {
+                      "name": "video",
+                      "contentType": "video/webm",
+                      "path": "C:\\Users\\subha\\OneDrive\\Documents\\PlaywrightAutomation\\test-results\\Retrytest-test-chromium-retry1\\video.webm"
+                    },
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "C:\\Users\\subha\\OneDrive\\Documents\\PlaywrightAutomation\\test-results\\Retrytest-test-chromium-retry1\\error-context.md"
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "C:\\Users\\subha\\OneDrive\\Documents\\PlaywrightAutomation\\tests\\Retrytest.spec.js",
+                    "column": 22,
+                    "line": 29
+                  }
+                },
+                {
+                  "workerIndex": 2,
+                  "parallelIndex": 0,
+                  "status": "failed",
+                  "duration": 16711,
+                  "error": {
+                    "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBeFalsy\u001b[2m()\u001b[22m\n\nReceived: \u001b[31mtrue\u001b[39m",
+                    "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBeFalsy\u001b[2m()\u001b[22m\n\nReceived: \u001b[31mtrue\u001b[39m\n    at C:\\Users\\subha\\OneDrive\\Documents\\PlaywrightAutomation\\tests\\Retrytest.spec.js:29:22",
+                    "location": {
+                      "file": "C:\\Users\\subha\\OneDrive\\Documents\\PlaywrightAutomation\\tests\\Retrytest.spec.js",
+                      "column": 22,
+                      "line": 29
+                    },
+                    "snippet": "\u001b[0m \u001b[90m 27 |\u001b[39m \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mwaitForTimeout(\u001b[35m3000\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 28 |\u001b[39m \u001b[36mconst\u001b[39m status\u001b[33m=\u001b[39m \u001b[36mawait\u001b[39m cart\u001b[33m.\u001b[39mcheckProductsInCart(\u001b[32m\"Samsung galaxy s6\"\u001b[39m)\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 29 |\u001b[39m expect(\u001b[36mawait\u001b[39m status)\u001b[33m.\u001b[39mtoBeFalsy()    \u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                      \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 30 |\u001b[39m\n \u001b[90m 31 |\u001b[39m\n \u001b[90m 32 |\u001b[39m\u001b[0m"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "C:\\Users\\subha\\OneDrive\\Documents\\PlaywrightAutomation\\tests\\Retrytest.spec.js",
+                        "column": 22,
+                        "line": 29
+                      },
+                      "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBeFalsy\u001b[2m()\u001b[22m\n\nReceived: \u001b[31mtrue\u001b[39m\n\n\u001b[0m \u001b[90m 27 |\u001b[39m \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mwaitForTimeout(\u001b[35m3000\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 28 |\u001b[39m \u001b[36mconst\u001b[39m status\u001b[33m=\u001b[39m \u001b[36mawait\u001b[39m cart\u001b[33m.\u001b[39mcheckProductsInCart(\u001b[32m\"Samsung galaxy s6\"\u001b[39m)\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 29 |\u001b[39m expect(\u001b[36mawait\u001b[39m status)\u001b[33m.\u001b[39mtoBeFalsy()    \u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                      \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 30 |\u001b[39m\n \u001b[90m 31 |\u001b[39m\n \u001b[90m 32 |\u001b[39m\u001b[0m\n\u001b[2m    at C:\\Users\\subha\\OneDrive\\Documents\\PlaywrightAutomation\\tests\\Retrytest.spec.js:29:22\u001b[22m"
+                    }
+                  ],
+                  "stdout": [
+                    {
+                      "text": "HTC One M9\n"
+                    },
+                    {
+                      "text": "Samsung galaxy s6\n"
+                    }
+                  ],
+                  "stderr": [],
+                  "retry": 2,
+                  "startTime": "2025-10-29T05:39:32.697Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "screenshot",
+                      "contentType": "image/png",
+                      "path": "C:\\Users\\subha\\OneDrive\\Documents\\PlaywrightAutomation\\test-results\\Retrytest-test-chromium-retry2\\test-failed-1.png"
+                    },
+                    {
+                      "name": "video",
+                      "contentType": "video/webm",
+                      "path": "C:\\Users\\subha\\OneDrive\\Documents\\PlaywrightAutomation\\test-results\\Retrytest-test-chromium-retry2\\video.webm"
+                    },
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "C:\\Users\\subha\\OneDrive\\Documents\\PlaywrightAutomation\\test-results\\Retrytest-test-chromium-retry2\\error-context.md"
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "C:\\Users\\subha\\OneDrive\\Documents\\PlaywrightAutomation\\tests\\Retrytest.spec.js",
+                    "column": 22,
+                    "line": 29
+                  }
+                }
+              ],
+              "status": "unexpected"
+            }
+          ],
+          "id": "e8e308d94aff913d4448-cdb3eb60f82b364c6d7a",
+          "file": "Retrytest.spec.js",
+          "line": 7,
+          "column": 5
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "stats": {
+    "startTime": "2025-10-29T05:38:55.046Z",
+    "duration": 54828.222,
+    "expected": 0,
+    "skipped": 0,
+    "unexpected": 1,
+    "flaky": 0
+  }
+}

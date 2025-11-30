@@ -1,0 +1,118 @@
+<testsuites id="" name="" tests="1" failures="1" skipped="0" errors="0" time="54.828222000000004">
+<testsuite name="Retrytest.spec.js" timestamp="2025-10-29T05:38:55.077Z" hostname="chromium" tests="1" failures="1" skipped="0" time="50.823" errors="0">
+<testcase name="test" classname="Retrytest.spec.js" time="50.823">
+<failure message="Retrytest.spec.js:7:5 test" type="FAILURE">
+<![CDATA[  [chromium] › Retrytest.spec.js:7:5 › test ────────────────────────────────────────────────────────
+
+    Error: expect(received).toBeFalsy()
+
+    Received: true
+
+      27 | await page.waitForTimeout(3000);
+      28 | const status= await cart.checkProductsInCart("Samsung galaxy s6");
+    > 29 | expect(await status).toBeFalsy()    ;
+         |                      ^
+      30 |
+      31 |
+      32 |
+        at C:\Users\subha\OneDrive\Documents\PlaywrightAutomation\tests\Retrytest.spec.js:29:22
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ..\test-results\Retrytest-test-chromium\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    ..\test-results\Retrytest-test-chromium\video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ..\test-results\Retrytest-test-chromium\error-context.md
+
+    attachment #4: trace (application/zip) ─────────────────────────────────────────────────────────
+    ..\test-results\Retrytest-test-chromium\trace.zip
+    Usage:
+
+        npx playwright show-trace ..\test-results\Retrytest-test-chromium\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Retry #1 ───────────────────────────────────────────────────────────────────────────────────────
+
+    Error: expect(received).toBeFalsy()
+
+    Received: true
+
+      27 | await page.waitForTimeout(3000);
+      28 | const status= await cart.checkProductsInCart("Samsung galaxy s6");
+    > 29 | expect(await status).toBeFalsy()    ;
+         |                      ^
+      30 |
+      31 |
+      32 |
+        at C:\Users\subha\OneDrive\Documents\PlaywrightAutomation\tests\Retrytest.spec.js:29:22
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ..\test-results\Retrytest-test-chromium-retry1\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    ..\test-results\Retrytest-test-chromium-retry1\video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ..\test-results\Retrytest-test-chromium-retry1\error-context.md
+
+    Retry #2 ───────────────────────────────────────────────────────────────────────────────────────
+
+    Error: expect(received).toBeFalsy()
+
+    Received: true
+
+      27 | await page.waitForTimeout(3000);
+      28 | const status= await cart.checkProductsInCart("Samsung galaxy s6");
+    > 29 | expect(await status).toBeFalsy()    ;
+         |                      ^
+      30 |
+      31 |
+      32 |
+        at C:\Users\subha\OneDrive\Documents\PlaywrightAutomation\tests\Retrytest.spec.js:29:22
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ..\test-results\Retrytest-test-chromium-retry2\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    ..\test-results\Retrytest-test-chromium-retry2\video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ..\test-results\Retrytest-test-chromium-retry2\error-context.md
+]]>
+</failure>
+<system-out>
+<![CDATA[Samsung galaxy s6
+
+[[ATTACHMENT|test-results\Retrytest-test-chromium\test-failed-1.png]]
+
+[[ATTACHMENT|test-results\Retrytest-test-chromium\video.webm]]
+
+[[ATTACHMENT|test-results\Retrytest-test-chromium\error-context.md]]
+
+[[ATTACHMENT|test-results\Retrytest-test-chromium\trace.zip]]
+Samsung galaxy s6
+
+[[ATTACHMENT|test-results\Retrytest-test-chromium-retry1\test-failed-1.png]]
+
+[[ATTACHMENT|test-results\Retrytest-test-chromium-retry1\video.webm]]
+
+[[ATTACHMENT|test-results\Retrytest-test-chromium-retry1\error-context.md]]
+HTC One M9
+Samsung galaxy s6
+
+[[ATTACHMENT|test-results\Retrytest-test-chromium-retry2\test-failed-1.png]]
+
+[[ATTACHMENT|test-results\Retrytest-test-chromium-retry2\video.webm]]
+
+[[ATTACHMENT|test-results\Retrytest-test-chromium-retry2\error-context.md]]
+]]>
+</system-out>
+</testcase>
+</testsuite>
+</testsuites>
